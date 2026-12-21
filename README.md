@@ -1,2 +1,2 @@
-# test-project-policy-test
-Test project for validating Konflux integration functionality in the staging policy test tenant.
+# Test Project
+This is a test project for testing Konflux functionality by the Konflux integration team.
